@@ -2,13 +2,13 @@
   "templates": {
     "_Template_NPC.md": {
       "state": "plugin",
-      "matches": "1.12.35",
+      "matches": "1.13.2",
       "decision": null,
-      "file_sha": "83fc97703fb329bb9b712606a5956f22362f7c67b37aa189d0dfc3bb18a4de18",
-      "shipped_sha": "83fc97703fb329bb9b712606a5956f22362f7c67b37aa189d0dfc3bb18a4de18",
-      "plugin": "1.12.35",
-      "on": "2026-11-17",
-      "why": "It is the plugin's 1.12.35 text."
+      "file_sha": "e84ca1918949b64678ce58fbfce9c9d11f32cdd0cccd5f8573be4e06f606f42a",
+      "shipped_sha": "e84ca1918949b64678ce58fbfce9c9d11f32cdd0cccd5f8573be4e06f606f42a",
+      "plugin": "1.13.2",
+      "on": "2026-12-08",
+      "why": "It was 1.12.100's text, unedited, so it was updated to 1.13.2."
     },
     "_Template_Location.md": {
       "state": "plugin",
@@ -32,13 +32,13 @@
     },
     "_Template_Creature.md": {
       "state": "plugin",
-      "matches": "1.12.35",
+      "matches": "1.13.2",
       "decision": null,
-      "file_sha": "82c40cfba8819987e8a4941e823ebaa6fec9f593da7e98f3205fad3a5109ebab",
-      "shipped_sha": "82c40cfba8819987e8a4941e823ebaa6fec9f593da7e98f3205fad3a5109ebab",
-      "plugin": "1.12.35",
-      "on": "2026-11-17",
-      "why": "It is the plugin's 1.12.35 text."
+      "file_sha": "3f22ab85bfda5eacd7fd86d71c589ccd42ba229a32bea991c2f4a5ca4d193d4d",
+      "shipped_sha": "3f22ab85bfda5eacd7fd86d71c589ccd42ba229a32bea991c2f4a5ca4d193d4d",
+      "plugin": "1.13.2",
+      "on": "2026-12-08",
+      "why": "It was 1.12.110's text, unedited, so it was updated to 1.13.2."
     },
     "_Template_Organization.md": {
       "state": "plugin",
@@ -82,13 +82,13 @@
     },
     "_Template_Document.md": {
       "state": "plugin",
-      "matches": "1.12.35",
+      "matches": "1.13.2",
       "decision": null,
-      "file_sha": "d7a80349cdf5643982ab4a24636c5b8953a1a8752155850bfa21d00a78700b15",
-      "shipped_sha": "d7a80349cdf5643982ab4a24636c5b8953a1a8752155850bfa21d00a78700b15",
-      "plugin": "1.12.35",
-      "on": "2026-11-17",
-      "why": "It is the plugin's 1.12.35 text."
+      "file_sha": "a5f4cffbada9bea72a597fe2aa1ccdf2beece400b0bf1f4412b9a3330a246ae2",
+      "shipped_sha": "a5f4cffbada9bea72a597fe2aa1ccdf2beece400b0bf1f4412b9a3330a246ae2",
+      "plugin": "1.13.2",
+      "on": "2026-12-08",
+      "why": "It was 1.12.100's text, unedited, so it was updated to 1.13.2."
     },
     "_Template_Prop.md": {
       "state": "plugin",
@@ -132,33 +132,33 @@
     },
     "_Template_Session.md": {
       "state": "plugin",
-      "matches": "1.12.38",
+      "matches": "1.13.2",
       "decision": null,
-      "file_sha": "2dec107245de47264b5e56414a9dcb07d9756b9dee3345647606f47ede91e719",
-      "shipped_sha": "2dec107245de47264b5e56414a9dcb07d9756b9dee3345647606f47ede91e719",
-      "plugin": "1.12.38",
-      "on": "2026-11-17",
-      "why": "It was 1.12.37's text, unedited, so it was updated to 1.12.38."
+      "file_sha": "c34b82c1e487d86993309f6ebe49d161425b5b3c7839fad2092aa799286244da",
+      "shipped_sha": "c34b82c1e487d86993309f6ebe49d161425b5b3c7839fad2092aa799286244da",
+      "plugin": "1.13.2",
+      "on": "2026-12-08",
+      "why": "It was 1.12.104's text, unedited, so it was updated to 1.13.2."
     },
     "_Template_Session_Plan.md": {
       "state": "plugin",
-      "matches": "1.12.94",
+      "matches": "1.13.2",
       "decision": null,
-      "file_sha": "26b0c3c78e646fa4ea788600933f393870d30ef45a6b9b773da2747eba6782b0",
-      "shipped_sha": "26b0c3c78e646fa4ea788600933f393870d30ef45a6b9b773da2747eba6782b0",
-      "plugin": "1.12.94",
-      "on": "2026-11-19",
-      "why": "It was 1.12.92's text, unedited, so it was updated to 1.12.94."
+      "file_sha": "9954212e581aa1deddc22134d8bb22a79b5922ddb71f9322cab50ba1dd69e24a",
+      "shipped_sha": "9954212e581aa1deddc22134d8bb22a79b5922ddb71f9322cab50ba1dd69e24a",
+      "plugin": "1.13.2",
+      "on": "2026-12-08",
+      "why": "It was 1.12.203's text, unedited, so it was updated to 1.13.2."
     },
     "_Template_Scene.md": {
       "state": "plugin",
-      "matches": "1.12.85",
+      "matches": "1.13.2",
       "decision": null,
-      "file_sha": "8f62e02109de4cf12d96a4359449b514c468d13f300d7e0bf160dc08ccceecea",
-      "shipped_sha": "8f62e02109de4cf12d96a4359449b514c468d13f300d7e0bf160dc08ccceecea",
-      "plugin": "1.12.85",
-      "on": "2026-11-18",
-      "why": "It was 1.12.84's text, unedited, so it was updated to 1.12.85."
+      "file_sha": "03dd9312b6e4566b60de021e453a41b0292671eaefd02d9c1e97abc76082193f",
+      "shipped_sha": "03dd9312b6e4566b60de021e453a41b0292671eaefd02d9c1e97abc76082193f",
+      "plugin": "1.13.2",
+      "on": "2026-12-08",
+      "why": "It was 1.12.205's text, unedited, so it was updated to 1.13.2."
     },
     "_Template_Chapter.md": {
       "state": "plugin",
@@ -234,9 +234,9 @@
   "answers": {
     "schema-mirror": {
       "answer": "yes",
-      "lines_sha": "7f42ded5e4325163e65515f72000ef75aea3b645fcc1e652cdb50a211f39edc5",
-      "on": "2026-11-18",
-      "plugin": "1.12.68"
+      "lines_sha": "92ad7e46f7387fbe448e22486e223e4564e3e6521472d9f401f1f41c642248ae",
+      "on": "2026-12-08",
+      "plugin": "1.13.2"
     }
   },
   "updates": [
@@ -693,6 +693,37 @@
       "asked": [],
       "left_open": [],
       "backup": ""
+    },
+    {
+      "from": "1.12.98",
+      "to": "1.13.2",
+      "on": "2026-12-08",
+      "did": [
+        "Updated the NPC template to 1.13.2 (it was 1.12.100's text, unedited).",
+        "Updated the Creature template to 1.13.2 (it was 1.12.110's text, unedited).",
+        "Updated the Document template to 1.13.2 (it was 1.12.100's text, unedited).",
+        "Updated the Session template to 1.13.2 (it was 1.12.104's text, unedited).",
+        "Updated the Session Plan template to 1.13.2 (it was 1.12.203's text, unedited).",
+        "Updated the Scene template to 1.13.2 (it was 1.12.205's text, unedited)."
+      ],
+      "asked": [],
+      "left_open": [
+        "schema-mirror"
+      ],
+      "backup": "/Users/antonypegg/.gm-apprentice/backups/gm-apprentice-snowbound-4d601ae6/20261209-020419.tar.gz"
+    },
+    {
+      "from": "1.13.2",
+      "to": "1.13.2",
+      "on": "2026-12-08",
+      "did": [
+        "Brought the vault's own copy of the built-in note types up to the plugin's."
+      ],
+      "asked": [
+        "schema-mirror"
+      ],
+      "left_open": [],
+      "backup": "/Users/antonypegg/.gm-apprentice/backups/gm-apprentice-snowbound-4d601ae6/20261209-020428.tar.gz"
     }
   ],
   "workarounds": [

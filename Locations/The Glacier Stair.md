@@ -20,6 +20,7 @@ relationships:
     strength: 8
     bidirectional: false
     description: "A level of the monastery"
+portrait: "_attachments/locations/the-glacier-stair.png"
 ---
 
 ## Description

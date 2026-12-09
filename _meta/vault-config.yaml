@@ -10,6 +10,7 @@ player_site:
   publish: false
   title: Snowbound
   theme:
+    campaign_image: "_attachments/locations/saint-aubren's-rest.png"
     tagline: A D&D escort job up a mountain pass, to a monastery that is very glad to see you.
     palette:
       primary: "#1f2a36"

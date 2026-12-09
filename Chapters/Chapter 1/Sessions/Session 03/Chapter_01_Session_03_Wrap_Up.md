@@ -58,6 +58,8 @@ Tam was at the bottom, in [[The Ice Cave|the ice]], in his shirt. Kael put the b
 
 [[The Dragon Under the Glacier|Something white]] was asleep on the coin. One eye opened. "I was the first guest of this house," it said. It told Lucan his teacher had written him first. It told them the sickness was its breath. It offered Grenna three nights for Hesta, and Kael Tam's bones, and Oswin the house, and Nim forty winters of coin, and Brannoc safe passage for every guest, and Ilyra the saint's story if she put out the lamp. Its price was Lucan, the lamp, and a new abbot. Nobody took it. Ilyra held the lamp up. "Then I will have Long Night early," said the Guest.
 
+![[chapter-01-session-03-the-guest-wakes.png]]
+
 Roll initiative.
 
 ## Memorable Moments

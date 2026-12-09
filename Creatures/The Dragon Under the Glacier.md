@@ -29,6 +29,7 @@ relationships:
     description: "Is given the order's dead, and the pilgrims"
     gm_only: true
 voice: "Slow, amused and exact: the voice of an old creditor. It counts in winters and names, puts a price on everything, and calls the house's charity its own. It never raises its voice; the cold does that. The menace is courtesy: it has been fed politely for forty winters and expects to be again. Callbacks: the register's names, the hymn's breath, the lamp it hates."
+portrait: "_attachments/creatures/the-dragon-under-the-glacier.png"
 ---
 
 ## What the PCs Know
