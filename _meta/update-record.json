@@ -152,13 +152,13 @@
     },
     "_Template_Scene.md": {
       "state": "plugin",
-      "matches": "1.13.2",
+      "matches": "1.13.4",
       "decision": null,
-      "file_sha": "03dd9312b6e4566b60de021e453a41b0292671eaefd02d9c1e97abc76082193f",
-      "shipped_sha": "03dd9312b6e4566b60de021e453a41b0292671eaefd02d9c1e97abc76082193f",
-      "plugin": "1.13.2",
-      "on": "2026-12-08",
-      "why": "It was 1.12.205's text, unedited, so it was updated to 1.13.2."
+      "file_sha": "583ac734e8406a1a039a339fbe6c8e18b6e6cf3f61914bd3852235abb7b391fe",
+      "shipped_sha": "583ac734e8406a1a039a339fbe6c8e18b6e6cf3f61914bd3852235abb7b391fe",
+      "plugin": "1.13.4",
+      "on": "2026-12-09",
+      "why": "It was 1.13.3's text, unedited, so it was updated to 1.13.4."
     },
     "_Template_Chapter.md": {
       "state": "plugin",

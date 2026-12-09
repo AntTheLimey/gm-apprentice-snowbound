@@ -47,7 +47,30 @@ The party has seen it: a white dragon asleep on forty winters of frozen coin in 
 
 ### Stats
 
-SRD **Young White Dragon** (CR 6; AC 17; HP 123; flies, burrows and swims).
+**Young White Dragon**
+
+**AC** 17 · **Initiative** +3 (13) · **HP** 123 (13d10+52) · **Speed** 40 ft., Burrow 20 ft., Fly 80 ft., Swim 40 ft.
+
+|     | Score | Mod | Save |
+|-----|-------|-----|------|
+| STR | 18 | +4 | +4 |
+| DEX | 10 | +0 | +3 |
+| CON | 18 | +4 | +4 |
+| INT | 6 | -2 | -2 |
+| WIS | 11 | +0 | +3 |
+| CHA | 12 | +1 | +1 |
+
+**Senses** blindsight 30 ft., darkvision 120 ft.
+**Immunities** Cold
+**CR** 6 (XP 2,300; PB +3)
+
+**Actions**
+- ***Multiattack.*** 3× Rend
+- ***Rend.*** +7, reach 10 ft., 2d4+4 slashing + 1d4 cold
+- ***Cold Breath (Recharge 5–6).*** 30-ft cone, DC 15 CON, 9d8 cold (half)
+
+**As written:** SRD **Young White Dragon** (CR 6; AC 17; HP 123; flies, burrows and swims).
+
 Tuned for session 4 below: the party arrives on one short rest, with
 Lucan supporting.
 
