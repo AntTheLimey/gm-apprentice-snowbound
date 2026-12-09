@@ -8,10 +8,8 @@ played_in:
 entities:
   - "[[The Dragon Under the Glacier]]"
   - "[[Master Orrin Gilt]]"
-  - "[[Abbot Severin]]"
-  - "[[Tam Rowe]]"
   - "[[Hesta's Letter]]"
-locations: ["[[The Glacier Stair]]"]
+locations: ["[[The Dragon's Cavern]]"]
 maps: []
 tags: []
 ---
